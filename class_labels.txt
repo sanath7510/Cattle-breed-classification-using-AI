@@ -1,0 +1,10 @@
+Brown_Swiss_cow
+Gir_cow
+Hariana_cow
+Holstein_Friesian_cow
+Jersey_cow
+Kankrej_cow
+Ongole_cow
+Red_Sindhi_cow
+Sahiwal_cow
+Tharparkar_cow
